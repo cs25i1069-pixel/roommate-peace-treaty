@@ -1,5 +1,4 @@
-# Roommate Peace Treaty - Household OOP Manager (C++17)
-**Course:** Object-Oriented Programming (OOP) in C++  
+# Roommate Peace Treaty - Household OOP Manager (C++17) 
 **Project Title:** Roommate Peace Treaty  
 
 ---
